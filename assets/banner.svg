@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-label="JhonesTV Streaming Premium — Sua diversão começa aqui">
+<defs><radialGradient id="bg" cx="50%" cy="0%" r="100%"><stop stop-color="#401015"/><stop offset="1" stop-color="#101014"/></radialGradient></defs>
+<rect x="1" y="1" width="958" height="238" rx="22" fill="url(#bg)" stroke="#47272d" stroke-width="2"/>
+<path d="M24 24h70M24 24v35M936 216h-70M936 216v-35" stroke="#e50914" stroke-width="2" fill="none"/>
+<g transform="translate(320 40)" stroke="#ff3544" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="0" y="10" width="47" height="34" rx="8"/><path d="M14 0l9 10L33 0"/><path d="M19 19l13 8-13 8z" fill="#ff3544" stroke="none"/></g>
+<g font-family="Arial,Helvetica,sans-serif"><text x="385" y="78" font-size="46" font-weight="800" fill="#fff">Jhones<tspan fill="#ff3544">TV</tspan></text><text x="480" y="110" text-anchor="middle" fill="#d8a9ad" font-size="13" font-weight="700" letter-spacing="5">STREAMING PREMIUM</text><text x="480" y="165" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">Sua diversão começa aqui.</text><text x="480" y="198" text-anchor="middle" font-size="17" fill="#b9b9c3">Mais entretenimento. Mais liberdade. Mais possibilidades.</text></g></svg>
