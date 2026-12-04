@@ -1,159 +1,69 @@
 <div align="center">
-
-# 🍿 JHONESTV
-
-### <strong>STREAMING PREMIUM</strong>
-
-<img src="https://img.shields.io/badge/ENTRETENIMENTO-PREMIUM-ffb000?style=for-the-badge&labelColor=111111" alt="JhonesTV Premium" />
-<img src="https://img.shields.io/badge/ANDROID-APK-ffb000?style=for-the-badge&logo=android&logoColor=111111&labelColor=111111" alt="JhonesTV APK" />
-<img src="https://img.shields.io/badge/PLANOS-DISPONÍVEIS-ffb000?style=for-the-badge&labelColor=111111" alt="Planos Disponíveis" />
-
-## ✨ SUA DIVERSÃO, SEM LIMITES!
-
-**Acesse streamings, filmes, séries e canais ao vivo em um só lugar.**  
-Uma experiência moderna, prática e envolvente para assistir o que quiser, quando quiser, no dispositivo que preferir.
-
-<br />
-
-<a href="https://jhonestv.infinityfree.me/">
-  <img src="https://img.shields.io/badge/🌐%20ACESSAR%20SITE%20OFICIAL-ffb000?style=for-the-badge&labelColor=111111" alt="Site Oficial" />
-</a>
-<a href="https://jhonestv.infinityfree.me/index.html#planos">
-  <img src="https://img.shields.io/badge/💎%20CONHECER%20PLANOS-ffb000?style=for-the-badge&labelColor=111111" alt="Conhecer Planos" />
-</a>
-<a href="https://github.com/ByJhonesDev/JhonesTV-Downloads/releases/latest/download/JhonesTV.apk">
-  <img src="https://img.shields.io/badge/📥%20BAIXAR%20JHONESTV%20APK-ffb000?style=for-the-badge&labelColor=111111" alt="Baixar JhonesTV APK" />
-</a>
-
+  <img src="assets/banner.svg" width="960" alt="JhonesTV — Streaming Premium. Sua diversão começa aqui." />
+  <h3>O melhor do entretenimento. No seu dispositivo favorito.</h3>
+  <p>TV ao vivo, filmes, séries e esportes em uma experiência moderna e intuitiva.</p>
+  <p>
+    <a href="https://jhonestv.infinityfree.me/"><img src="https://img.shields.io/badge/SITE_OFICIAL-E50914?style=for-the-badge&logoColor=white" alt="Site oficial" /></a>
+    <a href="https://jhonestv.infinityfree.me/index.html#planos"><img src="https://img.shields.io/badge/PLANOS_E_ASSINATURAS-25252D?style=for-the-badge" alt="Planos e assinaturas" /></a>
+    <a href="https://github.com/ByJhonesDev/JhonesTV-Downloads/releases"><img src="https://img.shields.io/badge/VERSOES_OFICIAIS-25252D?style=for-the-badge&logo=github&logoColor=white" alt="Versões oficiais" /></a>
+  </p>
 </div>
 
----
-
-## 🎬 Uma nova experiência de entretenimento
-
-Com o **JhonesTV**, você tem acesso a uma plataforma pensada para quem busca praticidade, qualidade e variedade em um só aplicativo.
-
-✔️ **Canais ao vivo**  
-✔️ **Filmes e lançamentos**  
-✔️ **Séries completas**  
-✔️ **Esportes e conteúdos especiais**  
-✔️ **Interface moderna e intuitiva**  
-✔️ **Qualidade SD, HD, Full HD e 4K** *(conforme disponibilidade)*
-
----
-
-## 🚀 Recursos premium do aplicativo
-
-<table>
-  <tr>
-    <td>📺 <strong>Canais ao vivo</strong></td>
-    <td>🎞️ <strong>Filmes e séries</strong></td>
-  </tr>
-  <tr>
-    <td>⚡ <strong>ExoPlayer e VLC integrados</strong></td>
-    <td>🔒 <strong>Controle parental</strong></td>
-  </tr>
-  <tr>
-    <td>⭐ <strong>Favoritos personalizados</strong></td>
-    <td>🧠 <strong>JhonesTV Connect</strong></td>
-  </tr>
-  <tr>
-    <td>📑 <strong>EPG / Guia de programação</strong></td>
-    <td>🕘 <strong>Histórico de reprodução</strong></td>
-  </tr>
-</table>
-
----
-
-## 📱 Compatibilidade
-
-O aplicativo oficial foi pensado especialmente para dispositivos Android compatíveis:
-
-| Dispositivo | Status |
-|---|---|
-| Android TV | ✅ Compatível |
-| Google TV | ✅ Compatível |
-| TV Box Android | ✅ Compatível |
-| Fire TV / Fire Stick compatível | ✅ Compatível |
-| Smartphones Android | ✅ Compatível |
-| Tablets Android | ✅ Compatível |
-| Projetores com Android | ✅ Compatível |
-
-> **Requisito mínimo:** Android 7.1 ou superior.
-
----
-
-## 📥 Download oficial
+## Central oficial de downloads
 
 <div align="center">
-
-### Baixe agora o aplicativo oficial do JhonesTV
-
-<a href="https://github.com/ByJhonesDev/JhonesTV-Downloads/releases/latest/download/JhonesTV.apk">
-  <img src="https://img.shields.io/badge/⬇%20DOWNLOAD%20OFICIAL%20JHONESTV-ffb000?style=for-the-badge&labelColor=111111" alt="Download Oficial JhonesTV" />
-</a>
-
-<br /><br />
-
-**Versão mais recente sempre disponível neste repositório.**
-
+  <p><b>Escolha sua plataforma e comece uma nova experiência.</b></p>
+  <a href="https://github.com/ByJhonesDev/JhonesTV-Downloads/releases/latest/download/JhonesTV-Windows-Setup.exe"><img src="assets/windows.svg" width="48%" alt="Baixar instalador Windows" /></a>
+  <a href="https://github.com/ByJhonesDev/JhonesTV-Downloads/releases/latest/download/JhonesTV.apk"><img src="assets/android.svg" width="48%" alt="Baixar APK Android" /></a>
+  <p><sub>Distribuição oficial · Windows e Android · Acesso mediante configuração do serviço</sub></p>
 </div>
 
----
-
-## 📺 Instalação rápida
-
-### Opção 1 — Downloader App
-Acesse o tutorial completo e utilize o **código oficial do Downloader** disponível no site.
-
-🔗 **Tutorial de instalação:**  
-https://jhonestv.infinityfree.me/index.html#instalar-app
-
-### Opção 2 — Download direto do APK
-Você também pode baixar diretamente o aplicativo pelo botão acima e realizar a instalação no seu aparelho Android compatível.
-
----
-
-## 💎 Planos e assinaturas
-
 <div align="center">
-
-### Escolha o plano ideal para você e sua família
-
-Assine o **JhonesTV** e aproveite uma experiência completa de entretenimento com muito mais praticidade, variedade e qualidade.
-
-<a href="https://jhonestv.infinityfree.me/index.html#planos">
-  <img src="https://img.shields.io/badge/💎%20VER%20PLANOS%20E%20ASSINATURAS-ffb000?style=for-the-badge&labelColor=111111" alt="Ver Planos e Assinaturas" />
-</a>
-
+  <img src="assets/experiencia.svg" width="960" alt="Uma experiência feita para você: TV ao vivo, filmes, séries, esportes, qualidade SD a 4K conforme a fonte e JhonesTV Connect." />
+  <img src="assets/recursos.svg" width="960" alt="Recursos: interface premium, catálogo, favoritos, histórico, EPG, controle parental, transmissão para TV e Connect." />
+  <p><sub>Os recursos, o catálogo e a qualidade de reprodução variam conforme a plataforma, a versão e a disponibilidade do serviço.</sub></p>
+  <img src="assets/dispositivos.svg" width="960" alt="Dispositivos: Windows, Android, Android TV, Google TV, TV Box, Fire TV e projetores Android compatíveis." />
 </div>
 
----
+## Instalação e primeiros passos
 
-## 🌐 Site oficial
+<details>
+<summary><b>💻 Windows — computadores e notebooks</b></summary>
 
-Acesse nosso site para conhecer melhor a plataforma, conferir os planos, obter suporte e acompanhar as instruções de instalação.
+1. Baixe o instalador oficial no card Windows.
+2. Execute `JhonesTV-Windows-Setup.exe` e siga o assistente de instalação.
+3. Abra o JhonesTV e localize o Connect ID e o Connect PIN.
+4. Envie os códigos apenas ao administrador autorizado.
+5. Aguarde a vinculação e a configuração do catálogo.
 
-🔗 **Site oficial:**  
-https://jhonestv.infinityfree.me/
+</details>
 
----
+<details>
+<summary><b>📱 Android — celulares e tablets</b></summary>
+
+1. Baixe o APK no card Android.
+2. Autorize a instalação pelo aplicativo de origem, se necessário.
+3. Instale o JhonesTV e siga as instruções de configuração.
+
+</details>
+
+<details>
+<summary><b>📺 Android TV, Google TV, TV Box e Fire TV</b></summary>
+
+Use o Downloader em dispositivos compatíveis ou siga o tutorial de instalação oficial.
+
+[Consultar tutorial de instalação](https://jhonestv.infinityfree.me/index.html#instalar-app)
+
+</details>
+
+## Atualizações e downloads oficiais
+
+Este repositório reúne os instaladores oficiais do JhonesTV. Consulte as versões publicadas para conferir as novidades e os arquivos disponíveis para cada plataforma.
+
+[Consultar histórico de versões e atualizações](https://github.com/ByJhonesDev/JhonesTV-Downloads/releases)
 
 <div align="center">
-
-## JHONESTV • STREAMING PREMIUM
-
-### Acesse tudo em um só lugar.
-### Viva o entretenimento sem limites.
-
-<a href="https://jhonestv.infinityfree.me/">
-  <img src="https://img.shields.io/badge/ENTRAR%20NO%20SITE-ffb000?style=for-the-badge&labelColor=111111" alt="Entrar no Site" />
-</a>
-
-</div>
-
----
-
-<div align="center">
-<sub>© 2026 JhonesTV — Todos os direitos reservados.</sub>
+  <a href="https://jhonestv.infinityfree.me/index.html#planos"><img src="assets/planos.svg" width="960" alt="Conhecer nossos planos" /></a>
+  <p><a href="https://jhonestv.infinityfree.me/">Site oficial e suporte</a> · <a href="https://github.com/ByJhonesDev/JhonesTV-Downloads/releases">Versões oficiais</a></p>
+  <img src="assets/rodape.svg" width="960" alt="JhonesTV — Streaming Premium. © 2026." />
 </div>
